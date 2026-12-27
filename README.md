@@ -25,7 +25,7 @@ Right now I'm focused on **applying AI to real data workflows**: automating repo
 | Project | What it is | Status |
 |---|---|---|
 | [Brent & gasoline in Spain](https://marcgivi.github.io/brent-gasoline-spain/) | 20 years of monthly data: Brent vs. Spanish gasoline prices, tax breakdown and the "rockets & feathers" asymmetry, with an interactive dashboard. [Repository →](https://github.com/marcgivi/brent-gasoline-spain) | ✅ Completed |
-| Official data report factory | A reusable pipeline: official APIs (INE, Bank of Spain, ECB) → historical CSV with quality checks → reports and Power BI, refreshed automatically every month | 🔜 Coming soon |
+| Data report factory | A reusable pipeline: official APIs (INE, Bank of Spain, ECB) → historical CSV with quality checks → reports and Power BI, refreshed automatically every month | 🔜 Coming soon |
 | Spanish credit risk observatory | Monthly dashboard of NPLs, Euribor, mortgages and unemployment with an early-warning indicator | 🔜 Coming soon |
 | Risk regulation assistant (RAG) | Ask questions about public banking regulation and get answers with the exact source paragraph | 🔜 Coming soon |
 
